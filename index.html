@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="theme-color" content="#080e22" />
-<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
-<meta name="author" content="DYillion" />
-<meta name="description" content="拆开礼盒，在飘雪与烟花中点亮一棵星光圣诞树。为朋友写下名字，送出一张会动的圣诞贺卡。" />
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080e22">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<meta name="author" content="DYillion">
+<meta name="description" content="拆开礼盒，在飘雪与烟花中点亮一棵星光圣诞树。为朋友写下名字，送出一张会动的圣诞贺卡。">
 <title>Starlight Tree · 星光圣诞树</title>
 <!--
 MIT License
@@ -31,7 +30,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>" />
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;🎄&lt;/text&gt;&lt;/svg&gt;">
 <style>
   :root{
     --rose:#f7c3d7;
@@ -478,7 +477,7 @@ SOFTWARE.
   }
 </style>
 </head>
-<body data-recipient="DYillion">
+<body data-recipient="Chun" data-card="">
 <canvas id="scene"></canvas>
 <div id="giftStage">
   <p class="dedication">A Gift for You</p>
@@ -493,7 +492,7 @@ SOFTWARE.
     <h2 id="customTitle">定制圣诞祝福</h2>
     <button type="button" id="closePersonal" aria-label="关闭">×</button>
     <label for="recipientName">收礼人的名字</label>
-    <input id="recipientName" required maxlength="24" autocomplete="off" placeholder="输入名字" />
+    <input id="recipientName" required="" maxlength="24" autocomplete="off" placeholder="输入名字">
     <p>名字会写在礼盒吊牌和开盒祝福里。下载的 HTML 贺卡可单独发送，使用默认音乐和卡片，不含本地照片和歌曲。</p>
     <div class="modal-actions">
       <button type="submit" class="btn">预览礼盒</button>
@@ -508,8 +507,8 @@ SOFTWARE.
 <div class="hud">
   <div class="brand">
     <svg viewBox="0 0 36 40" aria-hidden="true">
-      <path d="M18 2v9M13.5 6.5h9M15 4l6 5m-6 0 6-5M18 13 9 23l5-1-10 10Q17 27 32 32L22 22l5 1Z"/>
-      <path d="M18 30v7M12 37h12M3 14v5m-2.5-2.5h5M32 9v6m-3-3h6" stroke-width="1.2"/>
+      <path d="M18 2v9M13.5 6.5h9M15 4l6 5m-6 0 6-5M18 13 9 23l5-1-10 10Q17 27 32 32L22 22l5 1Z"></path>
+      <path d="M18 30v7M12 37h12M3 14v5m-2.5-2.5h5M32 9v6m-3-3h6" stroke-width="1.2"></path>
     </svg>
     <span>Starlight Tree</span>
   </div>
@@ -523,48 +522,48 @@ SOFTWARE.
 
   <div class="tools glass" role="group" aria-label="相册与场景">
     <button class="btn" id="btnPersonal" type="button" title="定制祝福" aria-label="定制祝福">
-      <svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="4" rx="1"/><path d="M5 13v8h14v-8M12 9v12M12 9C1 9 4 0 9 4q2 1 3 5c10 0 8-9 3-5q-2 1-3 5"/></svg>
+      <svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="4" rx="1"></rect><path d="M5 13v8h14v-8M12 9v12M12 9C1 9 4 0 9 4q2 1 3 5c10 0 8-9 3-5q-2 1-3 5"></path></svg>
       <span>定制祝福</span>
     </button>
     <i class="divider"></i>
     <label class="btn" title="读取本地图片文件夹">
-      <svg viewBox="0 0 24 24"><path d="M3 18V5a2 2 0 0 1 2-2h5l3 4h6a2 2 0 0 1 2 2v2M3 19l2-8h18l-2 8a2 2 0 0 1-2 1.5H5A2 2 0 0 1 3 19Z"/></svg>
-      <span>文件夹</span><input type="file" aria-label="读取图片文件夹" id="folderInput" webkitdirectory directory multiple accept="image/*" />
+      <svg viewBox="0 0 24 24"><path d="M3 18V5a2 2 0 0 1 2-2h5l3 4h6a2 2 0 0 1 2 2v2M3 19l2-8h18l-2 8a2 2 0 0 1-2 1.5H5A2 2 0 0 1 3 19Z"></path></svg>
+      <span>文件夹</span><input type="file" aria-label="读取图片文件夹" id="folderInput" webkitdirectory="" directory="" multiple="" accept="image/*">
     </label>
     <button class="btn" id="btnGallery" type="button" title="管理相册" aria-label="相册">
-      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.7"/><path d="m3 17 5-4 3 2 5-5 5 5"/></svg>
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"></rect><circle cx="8.5" cy="8.5" r="1.7"></circle><path d="m3 17 5-4 3 2 5-5 5 5"></path></svg>
       <span>相册</span><span id="photoCount">0</span>
     </button>
     <i class="divider"></i>
     <button class="btn" id="btnCam" aria-pressed="false" type="button" title="手势识别" aria-label="手势识别">
-      <svg viewBox="0 0 24 24"><path d="M7 13.5V5.7a1.7 1.7 0 0 1 3.4 0V11 3.4a1.7 1.7 0 0 1 3.4 0V11 5a1.7 1.7 0 0 1 3.4 0v7-4a1.7 1.7 0 0 1 3.4 0v7a7.5 7.5 0 0 1-7.5 7.5h-.7c-4 0-6.4-3-10-9a2 2 0 0 1 3-2.5L7 13.5Z"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M7 13.5V5.7a1.7 1.7 0 0 1 3.4 0V11 3.4a1.7 1.7 0 0 1 3.4 0V11 5a1.7 1.7 0 0 1 3.4 0v7-4a1.7 1.7 0 0 1 3.4 0v7a7.5 7.5 0 0 1-7.5 7.5h-.7c-4 0-6.4-3-10-9a2 2 0 0 1 3-2.5L7 13.5Z"></path></svg>
       <span>手势</span>
     </button>
     <button class="btn" id="btnSnow" aria-pressed="true" type="button" title="飘雪" aria-label="飘雪">
-      <svg viewBox="0 0 24 24"><path id="crystal" d="M12 1v22M9 3l3 3 3-3M9 21l3-3 3 3"/><use href="#crystal" transform="rotate(60 12 12)"/><use href="#crystal" transform="rotate(120 12 12)"/></svg>
+      <svg viewBox="0 0 24 24"><path id="crystal" d="M12 1v22M9 3l3 3 3-3M9 21l3-3 3 3"></path><use href="#crystal" transform="rotate(60 12 12)"></use><use href="#crystal" transform="rotate(120 12 12)"></use></svg>
       <span>飘雪</span>
     </button>
     <button class="btn" id="btnFireworks" aria-pressed="true" type="button" title="烟花" aria-label="烟花">
-      <svg viewBox="0 0 24 24"><path d="M12 18v-5m0-5V3m-2 7Q6 6 2 11m12-1q4-4 8 1M9 13q-4 0-5 4m11-4q4 0 5 4M6 4l2 2m8 0 2-2"/><path stroke-width="2.3" d="M12 22v0M2 5v0m20 0v0M7 20v0m10 0v0"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M12 18v-5m0-5V3m-2 7Q6 6 2 11m12-1q4-4 8 1M9 13q-4 0-5 4m11-4q4 0 5 4M6 4l2 2m8 0 2-2"></path><path stroke-width="2.3" d="M12 22v0M2 5v0m20 0v0M7 20v0m10 0v0"></path></svg>
       <span>烟花</span>
     </button>
   </div>
 
   <div class="player glass" role="group" aria-label="音乐">
-    <audio id="localMusic" loop></audio>
+    <audio id="localMusic" loop=""></audio>
     <button id="btnMusic" aria-pressed="false" type="button" title="播放音乐" aria-label="播放音乐">
-      <svg class="play" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z"/></svg>
-      <svg class="pause" viewBox="0 0 24 24"><path d="M5 4h4v16H5zm10 0h4v16h-4z"/></svg>
+      <svg class="play" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z"></path></svg>
+      <svg class="pause" viewBox="0 0 24 24"><path d="M5 4h4v16H5zm10 0h4v16h-4z"></path></svg>
     </button>
     <div class="track">
       <span id="trackTitle" aria-live="polite">Jingle Bells</span>
       <span id="trackType">默认八音盒</span>
-      <button id="btnDefault" type="button" hidden>恢复默认</button>
+      <button id="btnDefault" type="button" hidden="">恢复默认</button>
     </div>
     <i class="divider"></i>
     <label class="btn upload" title="选择本地音乐，仅在当前页面播放">
-      <svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg>
-      <span>上传音乐</span><input type="file" id="musicInput" aria-label="上传本地音乐" accept="audio/*,.mp3,.wav,.m4a,.flac,.ogg,.aac" />
+      <svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"></path></svg>
+      <span>上传音乐</span><input type="file" id="musicInput" aria-label="上传本地音乐" accept="audio/*,.mp3,.wav,.m4a,.flac,.ogg,.aac">
     </label>
   </div>
 
@@ -589,10 +588,10 @@ SOFTWARE.
     <span id="statusText"></span>
     <div class="modes glass" role="group" aria-label="场景模式">
       <button class="btn active" id="btnTree" type="button" title="聚合圣诞树 (Space)">
-        <svg viewBox="0 0 24 24"><path d="M12 2 6 9h3l-5 5h4l-6 5h20l-6-5h4l-5-5h3ZM12 19v3"/></svg>聚合
+        <svg viewBox="0 0 24 24"><path d="M12 2 6 9h3l-5 5h4l-6 5h20l-6-5h4l-5-5h3ZM12 19v3"></path></svg>聚合
       </button>
       <button class="btn" id="btnScatter" type="button" title="散开星空相册 (Z)">
-        <svg viewBox="0 0 24 24"><path d="M10 4q0 9-8 9 8 0 8 9 0-9 8-9-8 0-8-9ZM19 2v6m-3-3h6m-3 12v4m-2-2h4"/></svg>散开
+        <svg viewBox="0 0 24 24"><path d="M10 4q0 9-8 9 8 0 8 9 0-9 8-9-8 0-8-9ZM19 2v6m-3-3h6m-3 12v4m-2-2h4"></path></svg>散开
       </button>
     </div>
     <div class="focus-nav glass">
@@ -611,7 +610,7 @@ SOFTWARE.
   <div id="cam-label">手势未开启</div>
   <button id="cam-retry" type="button">重试</button>
 </div>
-<video id="cam-video" autoplay playsinline muted style="display:none"></video>
+<video id="cam-video" autoplay="" playsinline="" muted="" style="display:none"></video>
 
 <!-- 照片管理弹窗 -->
 <div id="gallery-modal" class="hidden">
@@ -627,11 +626,11 @@ SOFTWARE.
     <div class="modal-actions">
       <label class="btn">
         读取本地文件夹
-        <input type="file" id="modalFolderInput" webkitdirectory directory multiple accept="image/*" />
+        <input type="file" id="modalFolderInput" webkitdirectory="" directory="" multiple="" accept="image/*">
       </label>
       <label class="btn">
         + 添加单张/多张
-        <input type="file" id="fileInput" multiple accept="image/*" />
+        <input type="file" id="fileInput" multiple="" accept="image/*">
       </label>
       <button class="btn" id="btnRestoreDefault" type="button">恢复默认卡片</button>
       <button class="btn btn-danger" id="btnClearPhotos" type="button">清空全部</button>
@@ -4506,6 +4505,4 @@ SOFTWARE.
 
   boot();
 })();
-</script>
-</body>
-</html>
+</script></body></html>
